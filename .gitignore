@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+
+# 磁盘镜像、备份与恢复结果不要提交
+*.img
+*.raw
+*.dd
+*.vhd
+*.vmdk
+*.vdi
+*.ptbk
+*.partimg
+恢复结果/
+重复文件/
